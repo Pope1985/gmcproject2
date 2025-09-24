@@ -1,0 +1,134 @@
+nav{
+    margin-top: 30px;
+    padding-top: 30px;
+}
+.home-title {
+  font-size: 3rem;
+  font-weight: 700;
+  text-align: center;
+  margin-top: 3rem;
+  color: #2575fc;
+  font-family: 'Roboto', sans-serif;
+}
+.nav-link {
+  color: white;
+  background-color: #2575fc;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  margin: 0 0.5rem;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+p{
+    text-align: center;
+}
+
+.nav-link:hover {
+  background-color: #ff9800;
+  color: #fff;
+}
+
+.nav-link:active {
+  background-color: #e65100;
+  color: #fff;
+}
+.projects-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.project-card {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+  width: 300px;
+  padding: 1rem;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+}
+
+.project-image {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.project-title {
+  font-size: 1.5rem;
+  margin: 1rem 0 0.5rem;
+}
+
+.project-description {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 1rem;
+}
+
+.project-link {
+  text-decoration: none;
+  color: #2575fc;
+  font-weight: bold;
+}
+.contact-section {
+  background-color: #f9f9f9;
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.section-subtitle {
+  font-size: 1.2rem;
+  color: #666;
+  margin-bottom: 2rem;
+}
+
+.contact-form {
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.form-input,
+.form-textarea {
+  padding: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  width: 100%;
+}
+
+.form-textarea {
+  height: 150px;
+  resize: vertical;
+}
+
+.form-button {
+  background-color: #2575fc;
+  color: white;
+  border: none;
+  padding: 1rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.form-button:hover {
+  background-color: #1a5edb;
+}
+nav{
+    text-align: center;
+}
